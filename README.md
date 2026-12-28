@@ -158,6 +158,4 @@ The following test scenarios were completed manually using Swagger UI during dev
 
 These are manual functional tests, not an automated test suite.
 
-## Scope
 
-This project is a local learning backend. Production deployment, automated tests, and the optional bonus features are outside the documented scope.
